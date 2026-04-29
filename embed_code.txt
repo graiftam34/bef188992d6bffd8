@@ -1,0 +1,8 @@
+Video URL:
+https://graiftam34.github.io/player/?list=https://raw.githubusercontent.com/graiftam34/bef188992d6bffd8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://graiftam34.github.io/player/?list=https://raw.githubusercontent.com/graiftam34/bef188992d6bffd8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English (SDH)): https://user-images.dizzyhost.tech/subtitles/f3c86a0a18248ec0bef7f6f359a62c96.srt
